@@ -1,0 +1,85 @@
+:root {
+--Blue-500: hsl(215, 51%, 70%);
+--Cyan-400: hsl(178, 100%, 50%);
+
+--Blue-950-main-BG: hsl(217, 54%, 11%);
+--Blue-900-card-BG: hsl(216, 50%, 16%);
+--Blue-800-line: hsl(215, 32%, 27%);
+--White: hsl(0, 0%, 100%);
+
+--fs: 18px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--Blue-950-main-BG);
+}
+.nft-preview-card {
+    width: 380px;
+    padding: 25px;
+    border-radius: 20px;
+    background: var(--Blue-900-card-BG);
+    box-shadow: 0 15px 30px black;
+}
+.nft-preview-card > img {
+    width: 100%;
+    border-radius: 15px;
+}
+h1 {
+    color: var(--White);
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+.title {
+    color: var(--Blue-500);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.number {
+    color: var(--Cyan-400);
+    font-weight: bold;
+    font-size: var(--fs);
+}
+.day {
+    color: var(--Blue-500);
+    font-size: 16px;
+}
+hr {
+    border: none;
+    border-top: 1px solid var(--Blue-500);
+    margin-bottom: 20px;
+}
+.author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.author img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid var(--White);
+}
+.author-name {
+    color: var(--Blue-500);
+    font-size: 16px;
+}
+.author-name2 {
+    color: var(--White);
+}
